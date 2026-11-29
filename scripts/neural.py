@@ -163,7 +163,7 @@ def main():
          t.defs('<clipPath id="card"><rect width="830" height="520" rx="16"/></clipPath>' + "".join(
              f'<radialGradient id="h{k}"><stop offset="0" stop-color="{t.lang_color(l)}" stop-opacity=".20"/><stop offset="1" stop-color="{t.lang_color(l)}" stop-opacity="0"/></radialGradient>'
              for k, l in enumerate(langs))),
-         '<g clip-path="url(#card)">', t.card_open(W, H, "REPO NEURAL MAP", f"{n} repos &#183; {len(edges)} links &#183; {active} firing")]
+         '<g clip-path="url(#card)">', t.card_open(W, H, "REPO NEURAL MAP", f"{n} repos &#183; {len(edges)} links &#183; {active} firing &#183; {now:%Y-%m-%d} UTC")]
     for gx in range(LEFT, RIGHT + 1, 32):
         for gy in range(TOP, BOT + 1, 32):
             o.append(f'<circle cx="{gx}" cy="{gy}" r=".9" fill="#ffffff" fill-opacity=".07"/>')
