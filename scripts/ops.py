@@ -60,7 +60,7 @@ def main():
          "<title>ACTIVE OPS // flight recorder</title>",
          t.defs(f'<clipPath id="card"><rect width="{W}" height="{H}" rx="16"/></clipPath>'),
          '<g clip-path="url(#card)">',
-         t.card_open(W, H, "FLIGHT RECORDER", f"last {DAYS} days &#183; {total} pushes &#183; 6h bins")]
+         t.card_open(W, H, "FLIGHT RECORDER", f"last {DAYS} days &#183; {total} pushes &#183; 6h bins &#183; {now:%Y-%m-%d} UTC")]
 
     if not names:  # empty state with guidance (HIG: never a blank chart)
         o.append(f'<text x="{W / 2}" y="{H / 2}" font-size="{t.T_HEAD}" fill="{t.TEXT2}" text-anchor="middle">No pushes in the last {DAYS} days. The recorder fills as soon as I ship.</text>')
