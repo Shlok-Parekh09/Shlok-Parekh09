@@ -320,17 +320,17 @@ text{font-family:system-ui,-apple-system,'SF Pro Text','Segoe UI',Roboto,'Helvet
 <circle r="1.9" fill="#38bdf8" opacity="0"><animateMotion path="M444.0,132.3 L489.2,158.2" dur="2.9s" begin="-1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.15;.85;1" dur="2.9s" begin="-2.4s" repeatCount="indefinite"/></circle>
 <circle r="1.9" fill="#34d399" opacity="0"><animateMotion path="M627.4,369.2 L591.0,378.5" dur="6.0s" begin="-3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.15;.85;1" dur="6.0s" begin="-4.7s" repeatCount="indefinite"/></circle>
 <circle r="1.9" fill="#38bdf8" opacity="0"><animateMotion path="M444.0,132.3 L457.8,167.7" dur="5.0s" begin="-3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.15;.85;1" dur="5.0s" begin="-0.1s" repeatCount="indefinite"/></circle>
-<circle cx="481.0" cy="121.1" r="9.6" fill="#38bdf8" opacity="0" filter="url(#glow)"><animate attributeName="opacity" from="0" to="0.84" begin="0.20s" dur=".7s" fill="freeze"/></circle>
-<circle cx="581.6" cy="342.1" r="12.0" fill="#34d399" opacity="0" filter="url(#glow)"><animate attributeName="opacity" from="0" to="0.96" begin="0.23s" dur=".7s" fill="freeze"/></circle>
+<circle cx="481.0" cy="121.1" r="9.6" fill="#38bdf8" opacity="0"><animate attributeName="opacity" from="0" to="0.84" begin="0.20s" dur=".7s" fill="freeze"/></circle>
+<circle cx="581.6" cy="342.1" r="12.0" fill="#34d399" opacity="0" filter="url(#glow)"><animate attributeName="opacity" from="0" to="0.95" begin="0.23s" dur=".7s" fill="freeze"/></circle>
 <circle cx="581.6" cy="342.1" r="12.0" fill="none" stroke="#34d399" stroke-width="1.3" opacity="0"><animate attributeName="r" values="12.0;25.0" dur="2.8s" begin="1.81s" repeatCount="indefinite"/><animate attributeName="opacity" values=".85;0" dur="2.8s" begin="1.81s" repeatCount="indefinite"/></circle>
-<circle cx="489.2" cy="158.2" r="7.7" fill="#38bdf8" opacity="0" filter="url(#glow)"><animate attributeName="opacity" from="0" to="0.94" begin="0.25s" dur=".7s" fill="freeze"/></circle>
+<circle cx="489.2" cy="158.2" r="7.7" fill="#38bdf8" opacity="0" filter="url(#glow)"><animate attributeName="opacity" from="0" to="0.93" begin="0.25s" dur=".7s" fill="freeze"/></circle>
 <circle cx="489.2" cy="158.2" r="7.7" fill="none" stroke="#38bdf8" stroke-width="1.3" opacity="0"><animate attributeName="r" values="7.7;20.7" dur="2.8s" begin="2.12s" repeatCount="indefinite"/><animate attributeName="opacity" values=".85;0" dur="2.8s" begin="2.12s" repeatCount="indefinite"/></circle>
-<circle cx="627.4" cy="369.2" r="7.8" fill="#34d399" opacity="0" filter="url(#glow)"><animate attributeName="opacity" from="0" to="0.84" begin="0.28s" dur=".7s" fill="freeze"/></circle>
-<circle cx="618.0" cy="332.8" r="10.3" fill="#34d399" opacity="0" filter="url(#glow)"><animate attributeName="opacity" from="0" to="0.85" begin="0.30s" dur=".7s" fill="freeze"/></circle>
+<circle cx="627.4" cy="369.2" r="7.8" fill="#34d399" opacity="0"><animate attributeName="opacity" from="0" to="0.84" begin="0.28s" dur=".7s" fill="freeze"/></circle>
+<circle cx="618.0" cy="332.8" r="10.3" fill="#34d399" opacity="0" filter="url(#glow)"><animate attributeName="opacity" from="0" to="0.84" begin="0.30s" dur=".7s" fill="freeze"/></circle>
 <circle cx="444.0" cy="132.3" r="8.7" fill="#38bdf8" opacity="0"><animate attributeName="opacity" from="0" to="0.45" begin="0.33s" dur=".7s" fill="freeze"/></circle>
 <circle cx="457.8" cy="167.7" r="9.6" fill="#38bdf8" opacity="0"><animate attributeName="opacity" from="0" to="0.42" begin="0.35s" dur=".7s" fill="freeze"/></circle>
-<circle cx="591.0" cy="378.5" r="11.2" fill="#34d399" opacity="0"><animate attributeName="opacity" from="0" to="0.69" begin="0.38s" dur=".7s" fill="freeze"/></circle>
-<circle cx="172.5" cy="309.6" r="10.3" fill="#ffd23f" opacity="0"><animate attributeName="opacity" from="0" to="0.67" begin="0.40s" dur=".7s" fill="freeze"/></circle>
+<circle cx="591.0" cy="378.5" r="11.2" fill="#34d399" opacity="0"><animate attributeName="opacity" from="0" to="0.68" begin="0.38s" dur=".7s" fill="freeze"/></circle>
+<circle cx="172.5" cy="309.6" r="10.3" fill="#ffd23f" opacity="0"><animate attributeName="opacity" from="0" to="0.66" begin="0.40s" dur=".7s" fill="freeze"/></circle>
 <circle cx="481.0" cy="121.1" r="15.6" fill="none" stroke="#b4c4e8" stroke-width=".8" stroke-dasharray="2 3" opacity=".7"/>
 <circle cx="627.4" cy="369.2" r="13.8" fill="none" stroke="#b4c4e8" stroke-width=".8" stroke-dasharray="2 3" opacity=".7"/>
 <circle cx="618.0" cy="332.8" r="16.3" fill="none" stroke="#b4c4e8" stroke-width=".8" stroke-dasharray="2 3" opacity=".7"/>
@@ -338,7 +338,7 @@ text{font-family:system-ui,-apple-system,'SF Pro Text','Segoe UI',Roboto,'Helvet
 <text x="574.8" y="382.5" font-size="11" font-weight="400" fill="#b4c4e8" text-anchor="end" stroke="#08112b" stroke-width="3" paint-order="stroke">Real-Time-Anomaly_De</text>
 <text x="457.8" y="136.3" font-size="11" font-weight="400" fill="#b4c4e8" text-anchor="start" stroke="#08112b" stroke-width="3" paint-order="stroke">intrusion_detection</text>
 <text x="187.8" y="313.6" font-size="11" font-weight="400" fill="#b4c4e8" text-anchor="start" stroke="#08112b" stroke-width="3" paint-order="stroke">shlok-portfolio</text>
-<text x="501.9" y="162.2" font-size="11" font-weight="600" fill="#eef4ff" text-anchor="start" stroke="#08112b" stroke-width="3" paint-order="stroke">cipher-rakshak</text>
+<text x="472.4" y="171.7" font-size="11" font-weight="400" fill="#b4c4e8" text-anchor="start" stroke="#08112b" stroke-width="3" paint-order="stroke">Manhattan_Project</text>
 <text x="468" y="76" class="label" text-anchor="middle" style="fill:#38bdf8;stroke:#08112b;stroke-width:3px;paint-order:stroke">TypeScript &#183; 4</text>
 <text x="605" y="440" class="label" text-anchor="middle" style="fill:#34d399;stroke:#08112b;stroke-width:3px;paint-order:stroke">Python &#183; 4</text>
 <text x="172" y="394" class="label" text-anchor="middle" style="fill:#ffd23f;stroke:#08112b;stroke-width:3px;paint-order:stroke">JavaScript &#183; 1</text>
